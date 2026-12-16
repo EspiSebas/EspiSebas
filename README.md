@@ -63,30 +63,42 @@
 - Desarrollo de aplicaciones backend con Django  
 - Construcción de interfaces dinámicas con React  
 
-👉 (Aquí luego agregas tus repos reales de GitHub)
 
 ---
 
 ## 💼 Experiencia
 
 ### Desarrollador de Software Junior (Prácticas) — ePayco | 2025
-- Desarrollo e integración de APIs REST
-- Mejora de interfaces de usuario con React
-- Pruebas funcionales y corrección de errores
-- Documentación de desarrollos para mantenibilidad
+Responsabilidades:
+    • Desarrollar e integrar APIs REST para funcionalidades internas de la plataforma.
+    • Implementar mejoras en interfaces de usuario utilizando React.
+    • Ejecutar pruebas funcionales con Postman para validar endpoints.
+    • Identificar y corregir errores en transacciones, reportes y activación de productos.
+    • Documentar servicios, endpoints y cambios realizados.
+Logros:
+    • Contribuí a mejorar la estabilidad y funcionamiento de la plataforma mediante la corrección de errores.
+    • Facilité el mantenimiento y la integración del sistema mediante la documentación técnica.
 
 ---
 
 ### Desarrollador Full Stack Junior — Agencia Shavid Ramírez | 2025
-- Desarrollo de aplicaciones web con React
-- Consumo de APIs REST
-- Integración con bases de datos MySQL
-- Documentación de APIs con Swagger
-- Diseño de endpoints backend escalables
+Responsabilidades:
+    • Desarrollar aplicaciones web utilizando React.
+    • Integrar bases de datos MySQL para garantizar la persistencia de información.
+    • Diseñar y documentar APIs REST mediante Swagger.
+    • Implementar endpoints backend siguiendo buenas prácticas de desarrollo.
+    • Integrar componentes frontend y backend.
+Logros:
+    • Contribuí al desarrollo de aplicaciones web funcionales mediante la integración de frontend y backend.
+    • Mejoré la documentación y comprensión de los servicios mediante Swagger.
 
 ---
 
 ## 🎓 Educación
+
+🎓 Computación en la Nube (AWS) – Betek (Actualmente)
+
+🎓 Curso de ciencia de datos y curso de inteligencia de negocios BI (2026)
 
 🎓 Tecnólogo en Análisis y Desarrollo de Software — SENA (2025)
 
